@@ -193,9 +193,7 @@ def detect(image, x0, y0):
             continue
 
         yy, xx = np.where(labels == label)
-        weights = np.maximum(
-            1.0, val[yy, xx].astype(float)
-        )
+        weights = np.ones(len(xx), dtype=float)
         px = float(np.average(xx, weights=weights))
         py = float(np.average(yy, weights=weights))
         lat, lon = geo(px, py, x0, y0)
@@ -211,7 +209,7 @@ def detect(image, x0, y0):
             "lon": round(lon, 5),
             "area_px": area,
             "intensity_index": round(
-                float(weights.mean() / 255), 3
+                float(val[yy, xx].mean() / 255), 3
             ),
             "max_dbz": None
         })
@@ -223,7 +221,7 @@ def detect(image, x0, y0):
 
 
 def associate(old, new, dt):
-    if not old or not new:
+    if not old or not new or not MIN_DT <= dt <= MAX_DT:
         return []
 
     maxdist = MAX_SPEED * dt / 60
@@ -238,16 +236,13 @@ def associate(old, new, dt):
                 max(a["area_px"], b["area_px"])
                 / max(1, min(a["area_px"], b["area_px"]))
             )
-            if distance > maxdist or ratio > 3:
+            if distance > maxdist or ratio > 2:
                 continue
 
             cost[i, j] = (
                 distance / maxdist
                 + 0.25 * abs(math.log(ratio))
-                + 0.4 * abs(
-                    a["intensity_index"]
-                    - b["intensity_index"]
-                )
+
             )
 
     rows, cols = linear_sum_assignment(cost)
@@ -263,9 +258,9 @@ def associate(old, new, dt):
         row = sorted(v for v in cost[i] if v < 1e8)
         col = sorted(v for v in cost[:, j] if v < 1e8)
 
-        if len(row) > 1 and row[1] - row[0] < 0.12:
+        if len(row) > 1 and row[1] - row[0] < 0.20:
             continue
-        if len(col) > 1 and col[1] - col[0] < 0.12:
+        if len(col) > 1 and col[1] - col[0] < 0.20:
             continue
 
         result.append((int(i), int(j)))
@@ -291,7 +286,7 @@ def load_history():
                 )
 
         # Non importare collegamenti V2.2 sospetti.
-        if obj.get("schema_version") != 5:
+        if obj.get("schema_version") != 5 or obj.get("tracking_revision") != 2:
             return {"tracks": {}, "next_id": next_id}
 
         if obj.get("source_id") != "RAINVIEWER":
@@ -331,6 +326,7 @@ def main():
             )
             if (
                 current.get("schema_version") == 5
+                and current.get("tracking_revision") == 2
                 and epoch(current["timestamp"]) >= epoch(t1)
             ):
                 print("ARGO: scansione già elaborata")
@@ -392,6 +388,10 @@ def main():
         if alternatives and (
             alternatives[0][0] - distance < 1.0
         ):
+            continue
+
+        competing = [item for item in candidates if item[2] == key and item[1] != i]
+        if competing and competing[0][0] - distance < 1.0:
             continue
 
         old_to_track[i] = key
@@ -483,6 +483,7 @@ def main():
 
     payload = {
         "schema_version": 5,
+        "tracking_revision": 2,
         "timestamp": t1,
         "generated_at": datetime.now(
             timezone.utc
@@ -507,6 +508,7 @@ def main():
 
     write("argo_history.json", {
         "schema_version": 5,
+        "tracking_revision": 2,
         "source_id": "RAINVIEWER",
         "next_id": next_id,
         "tracks": tracks
