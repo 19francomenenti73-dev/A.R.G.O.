@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-01T12:00:00Z",
-  "generated_at": "2026-12-01T12:00:52.722217+00:00",
+  "timestamp": "2026-12-01T12:30:00Z",
+  "generated_at": "2026-12-01T12:30:51.123396+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,364 +11,264 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/d953aedd4160",
+    "path": "/v2/radar/6c2facae8ace",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
   },
-  "cell_count": 25,
-  "observed_vectors": 13,
+  "cell_count": 17,
+  "observed_vectors": 11,
   "cells": [
     {
-      "lat": 40.9004,
-      "lon": 10.47994,
-      "area_px": 909,
-      "intensity_index": 0.738,
-      "max_dbz": null,
-      "id": "ARGO-011744",
-      "track_id": "ARGO-011744",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 23.78,
-        "direction_deg": 201.1,
-        "distance_km": 3.96,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 42.11609,
-      "lon": 15.55368,
-      "area_px": 438,
-      "intensity_index": 0.79,
-      "max_dbz": null,
-      "id": "ARGO-011745",
-      "track_id": "ARGO-011745",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 32.83,
-        "direction_deg": 177.9,
-        "distance_km": 5.47,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 37.35755,
-      "lon": 15.11633,
-      "area_px": 435,
-      "intensity_index": 0.707,
-      "max_dbz": null,
-      "id": "ARGO-011746",
-      "track_id": "ARGO-011746",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 50.03,
-        "direction_deg": 212.7,
-        "distance_km": 8.34,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 41.53513,
-      "lon": 15.77648,
-      "area_px": 197,
-      "intensity_index": 0.807,
-      "max_dbz": null,
-      "id": "ARGO-011747",
-      "track_id": "ARGO-011747",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 27.43,
-        "direction_deg": 121.0,
-        "distance_km": 4.57,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 40.1978,
-      "lon": 11.05896,
-      "area_px": 157,
-      "intensity_index": 0.755,
-      "max_dbz": null,
-      "id": "ARGO-011749",
-      "track_id": "ARGO-011749",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 15.91,
-        "direction_deg": 200.6,
-        "distance_km": 2.65,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 40.73211,
-      "lon": 10.92924,
-      "area_px": 122,
-      "intensity_index": 0.868,
-      "max_dbz": null,
-      "id": "ARGO-011750",
-      "track_id": "ARGO-011750",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 10.7,
-        "direction_deg": 269.1,
-        "distance_km": 1.78,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 39.51202,
-      "lon": 16.66524,
-      "area_px": 119,
-      "intensity_index": 0.825,
-      "max_dbz": null,
-      "id": "ARGO-011748",
-      "track_id": "ARGO-011748",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 8.71,
-        "direction_deg": 52.3,
-        "distance_km": 1.45,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 41.94362,
-      "lon": 15.11043,
-      "area_px": 104,
-      "intensity_index": 0.861,
-      "max_dbz": null,
-      "id": "ARGO-011757",
-      "track_id": "ARGO-011757",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 42.45978,
-      "lon": 15.93787,
-      "area_px": 100,
-      "intensity_index": 0.824,
-      "max_dbz": null,
-      "id": "ARGO-011758",
-      "track_id": "ARGO-011758",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 37.7644,
-      "lon": 15.33425,
-      "area_px": 99,
-      "intensity_index": 0.798,
-      "max_dbz": null,
-      "id": "ARGO-011759",
-      "track_id": "ARGO-011759",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 40.82999,
-      "lon": 16.21137,
-      "area_px": 74,
-      "intensity_index": 0.781,
-      "max_dbz": null,
-      "id": "ARGO-011752",
-      "track_id": "ARGO-011752",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 23.92,
-        "direction_deg": 204.1,
-        "distance_km": 3.99,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 36.64625,
-      "lon": 15.60225,
-      "area_px": 66,
-      "intensity_index": 0.794,
-      "max_dbz": null,
-      "id": "ARGO-011755",
-      "track_id": "ARGO-011755",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 8.96,
-        "direction_deg": 279.6,
-        "distance_km": 1.49,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 41.91474,
-      "lon": 14.68262,
-      "area_px": 63,
-      "intensity_index": 0.877,
-      "max_dbz": null,
-      "id": "ARGO-011751",
-      "track_id": "ARGO-011751",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 20.0,
-        "direction_deg": 209.4,
-        "distance_km": 3.33,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 40.93469,
-      "lon": 11.22613,
-      "area_px": 58,
-      "intensity_index": 0.766,
-      "max_dbz": null,
-      "id": "ARGO-011754",
-      "track_id": "ARGO-011754",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 19.82,
-        "direction_deg": 213.8,
-        "distance_km": 3.3,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 37.93143,
-      "lon": 15.60984,
-      "area_px": 57,
-      "intensity_index": 0.685,
-      "max_dbz": null,
-      "id": "ARGO-011753",
-      "track_id": "ARGO-011753",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 18.35,
-        "direction_deg": 108.3,
-        "distance_km": 3.06,
-        "interval_min": 10.0
-      },
-      "vectors": {}
-    },
-    {
-      "lat": 47.34754,
-      "lon": 16.12632,
-      "area_px": 41,
-      "intensity_index": 0.566,
-      "max_dbz": null,
-      "id": "ARGO-011760",
-      "track_id": "ARGO-011760",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 42.28544,
-      "lon": 15.96834,
-      "area_px": 38,
-      "intensity_index": 0.813,
-      "max_dbz": null,
-      "id": "ARGO-011761",
-      "track_id": "ARGO-011761",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 42.36118,
-      "lon": 14.01915,
-      "area_px": 37,
+      "lat": 42.15684,
+      "lon": 15.63174,
+      "area_px": 620,
       "intensity_index": 0.811,
       "max_dbz": null,
-      "id": "ARGO-011762",
-      "track_id": "ARGO-011762",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 45.52394,
-      "lon": 19.57261,
-      "area_px": 35,
-      "intensity_index": 0.88,
-      "max_dbz": null,
-      "id": "ARGO-011763",
-      "track_id": "ARGO-011763",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 42.22526,
-      "lon": 14.71791,
-      "area_px": 35,
-      "intensity_index": 0.887,
-      "max_dbz": null,
-      "id": "ARGO-011756",
-      "track_id": "ARGO-011756",
+      "id": "ARGO-011771",
+      "track_id": "ARGO-011771",
       "motion": {
         "type": "observed",
-        "speed_kmh": 9.74,
-        "direction_deg": 99.2,
-        "distance_km": 1.62,
+        "speed_kmh": 29.54,
+        "direction_deg": 54.4,
+        "distance_km": 4.92,
         "interval_min": 10.0
       },
       "vectors": {}
     },
     {
-      "lat": 41.51886,
-      "lon": 15.48248,
-      "area_px": 32,
-      "intensity_index": 0.841,
+      "lat": 37.32503,
+      "lon": 15.17439,
+      "area_px": 509,
+      "intensity_index": 0.725,
       "max_dbz": null,
-      "id": "ARGO-011764",
-      "track_id": "ARGO-011764",
+      "id": "ARGO-011769",
+      "track_id": "ARGO-011769",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 79.52,
+        "direction_deg": 188.1,
+        "distance_km": 13.25,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 41.0345,
+      "lon": 10.37158,
+      "area_px": 454,
+      "intensity_index": 0.746,
+      "max_dbz": null,
+      "id": "ARGO-011770",
+      "track_id": "ARGO-011770",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 19.33,
+        "direction_deg": 216.4,
+        "distance_km": 3.22,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 40.56659,
+      "lon": 10.64795,
+      "area_px": 260,
+      "intensity_index": 0.727,
+      "max_dbz": null,
+      "id": "ARGO-011772",
+      "track_id": "ARGO-011772",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 32.09,
+        "direction_deg": 40.1,
+        "distance_km": 5.35,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 40.23304,
+      "lon": 11.00633,
+      "area_px": 145,
+      "intensity_index": 0.829,
+      "max_dbz": null,
+      "id": "ARGO-011774",
+      "track_id": "ARGO-011774",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 3.65,
+        "direction_deg": 279.1,
+        "distance_km": 0.61,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 37.77287,
+      "lon": 15.40155,
+      "area_px": 137,
+      "intensity_index": 0.692,
+      "max_dbz": null,
+      "id": "ARGO-011780",
+      "track_id": "ARGO-011780",
       "motion": null,
       "vectors": {}
     },
     {
-      "lat": 47.86786,
-      "lon": 17.74044,
-      "area_px": 31,
-      "intensity_index": 0.665,
+      "lat": 41.53546,
+      "lon": 15.7719,
+      "area_px": 123,
+      "intensity_index": 0.837,
       "max_dbz": null,
-      "id": "ARGO-011765",
-      "track_id": "ARGO-011765",
+      "id": "ARGO-011773",
+      "track_id": "ARGO-011773",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 23.25,
+        "direction_deg": 38.7,
+        "distance_km": 3.88,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 40.68486,
+      "lon": 16.17715,
+      "area_px": 75,
+      "intensity_index": 0.768,
+      "max_dbz": null,
+      "id": "ARGO-011776",
+      "track_id": "ARGO-011776",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 10.55,
+        "direction_deg": 211.7,
+        "distance_km": 1.76,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 41.89588,
+      "lon": 15.17706,
+      "area_px": 69,
+      "intensity_index": 0.884,
+      "max_dbz": null,
+      "id": "ARGO-011775",
+      "track_id": "ARGO-011775",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 59.75,
+        "direction_deg": 116.3,
+        "distance_km": 9.96,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 39.81369,
+      "lon": 10.2117,
+      "area_px": 59,
+      "intensity_index": 0.716,
+      "max_dbz": null,
+      "id": "ARGO-011781",
+      "track_id": "ARGO-011781",
       "motion": null,
       "vectors": {}
     },
     {
-      "lat": 42.12662,
-      "lon": 14.53101,
-      "area_px": 31,
+      "lat": 36.12867,
+      "lon": 15.81828,
+      "area_px": 54,
+      "intensity_index": 0.697,
+      "max_dbz": null,
+      "id": "ARGO-011782",
+      "track_id": "ARGO-011782",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 40.79292,
+      "lon": 11.00166,
+      "area_px": 43,
+      "intensity_index": 0.869,
+      "max_dbz": null,
+      "id": "ARGO-011778",
+      "track_id": "ARGO-011778",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 14.89,
+        "direction_deg": 116.7,
+        "distance_km": 2.48,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 46.9872,
+      "lon": 19.19124,
+      "area_px": 41,
+      "intensity_index": 0.63,
+      "max_dbz": null,
+      "id": "ARGO-011783",
+      "track_id": "ARGO-011783",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 37.9104,
+      "lon": 15.70825,
+      "area_px": 40,
       "intensity_index": 0.817,
       "max_dbz": null,
-      "id": "ARGO-011766",
-      "track_id": "ARGO-011766",
+      "id": "ARGO-011777",
+      "track_id": "ARGO-011777",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 27.11,
+        "direction_deg": 116.5,
+        "distance_km": 4.52,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 37.30239,
+      "lon": 14.81823,
+      "area_px": 33,
+      "intensity_index": 0.792,
+      "max_dbz": null,
+      "id": "ARGO-011784",
+      "track_id": "ARGO-011784",
       "motion": null,
       "vectors": {}
     },
     {
-      "lat": 45.32232,
-      "lon": 19.93981,
-      "area_px": 29,
-      "intensity_index": 0.748,
+      "lat": 40.88796,
+      "lon": 11.16126,
+      "area_px": 26,
+      "intensity_index": 0.843,
       "max_dbz": null,
-      "id": "ARGO-011767",
-      "track_id": "ARGO-011767",
-      "motion": null,
+      "id": "ARGO-011779",
+      "track_id": "ARGO-011779",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 10.74,
+        "direction_deg": 219.0,
+        "distance_km": 1.79,
+        "interval_min": 10.0
+      },
       "vectors": {}
     },
     {
-      "lat": 35.29882,
-      "lon": 14.88761,
-      "area_px": 29,
-      "intensity_index": 0.839,
+      "lat": 37.71998,
+      "lon": 14.64082,
+      "area_px": 25,
+      "intensity_index": 0.661,
       "max_dbz": null,
-      "id": "ARGO-011768",
-      "track_id": "ARGO-011768",
+      "id": "ARGO-011785",
+      "track_id": "ARGO-011785",
       "motion": null,
       "vectors": {}
     }
