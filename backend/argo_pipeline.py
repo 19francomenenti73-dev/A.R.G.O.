@@ -107,8 +107,8 @@ def frames():
     past = sorted(
         obj["radar"]["past"], key=lambda f: f["time"]
     )
-    if len(past) < 2:
-        raise RuntimeError("Servono due scansioni")
+    if len(past) < 3:
+        raise RuntimeError("Servono tre scansioni")
 
     a, b = past[-2:]
     dt = (b["time"] - a["time"]) / 60
@@ -121,7 +121,7 @@ def frames():
         raise RuntimeError("Intervallo radar anomalo")
     if not -5 <= age <= MAX_AGE:
         raise RuntimeError("Scansione radar obsoleta")
-    return host, a, b, dt
+    return host, past[-3], a, b, dt
 
 
 def bounds():
@@ -311,7 +311,7 @@ def write(name, obj):
 
 
 def main():
-    host, older, newer, dt = frames()
+    host, earliest, older, newer, dt = frames()
     t0, t1 = stamp(older["time"]), stamp(newer["time"])
     history = load_history()
     tracks = history["tracks"]
@@ -339,6 +339,14 @@ def main():
     old = detect(old_image, x0, y0)
     cells = detect(new_image, x0, y0)
     pairs = associate(old, cells, dt)
+    tprev = stamp(earliest["time"])
+    previous_dt = (older["time"]-earliest["time"])/60
+    previous_cells = []
+    previous_matches = {}
+    if MIN_DT <= previous_dt <= MAX_DT:
+        previous_image, px0, py0 = mosaic(host, earliest)
+        previous_cells = detect(previous_image, px0, py0)
+        previous_matches = {j:i for i,j in associate(previous_cells, old, previous_dt)}
 
     cutoff = newer["time"] - HISTORY_HOURS * 3600
     tracks = {
@@ -429,13 +437,13 @@ def main():
 
         if key is None:
             key = allocate()
-            tracks[key] = {
-                "observations": [{
-                    "lat": a["lat"],
-                    "lon": a["lon"],
-                    "timestamp": t0
-                }]
-            }
+            seed = []
+            if i in previous_matches:
+                p = previous_cells[previous_matches[i]]
+                if km(p,a) >= MIN_VECTOR_KM and angle_difference(bearing(p,a),bearing(a,b)) <= MAX_TURN:
+                    seed.append({"lat":p["lat"],"lon":p["lon"],"timestamp":tprev})
+            seed.append({"lat":a["lat"],"lon":a["lon"],"timestamp":t0})
+            tracks[key] = {"observations":seed}
 
         observations = tracks[key]["observations"]
         if observations[-1]["timestamp"] != t0:
@@ -521,6 +529,7 @@ def main():
         "previous_cells": len(old),
         "current_cells": len(cells),
         "matched_cells": observed_count,
+        "two_segment_tracks": sum(len(tracks[c["track_id"]]["observations"]) >= 3 for c in cells),
         "rejected_turns": rejected_turns,
         "quality_status": "experimental"
     })
