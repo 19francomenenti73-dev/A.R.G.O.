@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-03T14:30:00Z",
-  "generated_at": "2026-12-03T14:30:54.298428+00:00",
+  "timestamp": "2026-12-03T15:00:00Z",
+  "generated_at": "2026-12-03T15:01:05.534492+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,29 +11,62 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/c38f3b9c5941",
+    "path": "/v2/radar/1156ce0e04c2",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
   },
-  "cell_count": 1,
+  "cell_count": 4,
   "observed_vectors": 1,
   "cells": [
     {
-      "lat": 47.57805,
-      "lon": 7.06507,
-      "area_px": 8982,
+      "lat": 47.57479,
+      "lon": 7.11522,
+      "area_px": 8242,
       "intensity_index": 0.803,
       "max_dbz": null,
-      "id": "ARGO-012876",
-      "track_id": "ARGO-012876",
+      "id": "ARGO-012877",
+      "track_id": "ARGO-012877",
       "motion": {
         "type": "observed",
-        "speed_kmh": 6.42,
-        "direction_deg": 28.3,
-        "distance_km": 1.07,
+        "speed_kmh": 8.12,
+        "direction_deg": 169.2,
+        "distance_km": 1.35,
         "interval_min": 10.0
       },
+      "vectors": {}
+    },
+    {
+      "lat": 44.21988,
+      "lon": 18.63815,
+      "area_px": 342,
+      "intensity_index": 0.861,
+      "max_dbz": null,
+      "id": "ARGO-012878",
+      "track_id": "ARGO-012878",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 44.5079,
+      "lon": 19.26952,
+      "area_px": 44,
+      "intensity_index": 0.833,
+      "max_dbz": null,
+      "id": "ARGO-012879",
+      "track_id": "ARGO-012879",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 46.33127,
+      "lon": 6.75765,
+      "area_px": 31,
+      "intensity_index": 0.739,
+      "max_dbz": null,
+      "id": "ARGO-012880",
+      "track_id": "ARGO-012880",
+      "motion": null,
       "vectors": {}
     }
   ]
