@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-03T23:30:00Z",
-  "generated_at": "2026-12-03T23:30:57.114455+00:00",
+  "timestamp": "2026-12-04T00:00:00Z",
+  "generated_at": "2026-12-04T00:00:53.400391+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,39 +11,61 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/766761d007a7",
+    "path": "/v2/radar/0a59af34061a",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
   },
-  "cell_count": 2,
+  "cell_count": 4,
   "observed_vectors": 1,
   "cells": [
     {
-      "lat": 35.97682,
-      "lon": 15.95288,
-      "area_px": 90,
-      "intensity_index": 0.679,
+      "lat": 35.91543,
+      "lon": 15.83248,
+      "area_px": 56,
+      "intensity_index": 0.76,
       "max_dbz": null,
-      "id": "ARGO-012935",
-      "track_id": "ARGO-012935",
+      "id": "ARGO-012937",
+      "track_id": "ARGO-012937",
       "motion": {
         "type": "observed",
-        "speed_kmh": 33.47,
-        "direction_deg": 8.8,
-        "distance_km": 5.58,
+        "speed_kmh": 22.36,
+        "direction_deg": 244.8,
+        "distance_km": 3.73,
         "interval_min": 10.0
       },
       "vectors": {}
     },
     {
-      "lat": 44.79492,
-      "lon": 5.23499,
-      "area_px": 56,
-      "intensity_index": 0.662,
+      "lat": 45.26973,
+      "lon": 5.69946,
+      "area_px": 54,
+      "intensity_index": 0.788,
       "max_dbz": null,
-      "id": "ARGO-012936",
-      "track_id": "ARGO-012936",
+      "id": "ARGO-012938",
+      "track_id": "ARGO-012938",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 45.05081,
+      "lon": 5.12552,
+      "area_px": 41,
+      "intensity_index": 0.788,
+      "max_dbz": null,
+      "id": "ARGO-012939",
+      "track_id": "ARGO-012939",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 45.09923,
+      "lon": 5.51953,
+      "area_px": 35,
+      "intensity_index": 0.761,
+      "max_dbz": null,
+      "id": "ARGO-012940",
+      "track_id": "ARGO-012940",
       "motion": null,
       "vectors": {}
     }
