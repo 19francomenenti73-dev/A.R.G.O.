@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-04T20:00:00Z",
-  "generated_at": "2026-12-04T20:00:54.117753+00:00",
+  "timestamp": "2026-12-04T20:30:00Z",
+  "generated_at": "2026-12-04T20:30:50.717943+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,40 +11,51 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/ca755322bea5",
+    "path": "/v2/radar/de0ffcd964cf",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
   },
-  "cell_count": 2,
+  "cell_count": 3,
   "observed_vectors": 1,
   "cells": [
     {
-      "lat": 48.47768,
-      "lon": 19.56984,
-      "area_px": 248,
-      "intensity_index": 0.648,
+      "lat": 48.27344,
+      "lon": 19.54216,
+      "area_px": 96,
+      "intensity_index": 0.618,
       "max_dbz": null,
-      "id": "ARGO-013044",
-      "track_id": "ARGO-013044",
+      "id": "ARGO-013045",
+      "track_id": "ARGO-013045",
+      "motion": {
+        "type": "observed",
+        "speed_kmh": 53.16,
+        "direction_deg": 208.8,
+        "distance_km": 8.86,
+        "interval_min": 10.0
+      },
+      "vectors": {}
+    },
+    {
+      "lat": 46.66733,
+      "lon": 19.6916,
+      "area_px": 59,
+      "intensity_index": 0.793,
+      "max_dbz": null,
+      "id": "ARGO-013046",
+      "track_id": "ARGO-013046",
       "motion": null,
       "vectors": {}
     },
     {
-      "lat": 48.0634,
-      "lon": 5.11503,
-      "area_px": 43,
-      "intensity_index": 0.776,
+      "lat": 46.43611,
+      "lon": 5.63261,
+      "area_px": 26,
+      "intensity_index": 0.848,
       "max_dbz": null,
-      "id": "ARGO-013043",
-      "track_id": "ARGO-013043",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 28.35,
-        "direction_deg": 323.8,
-        "distance_km": 4.72,
-        "interval_min": 10.0
-      },
+      "id": "ARGO-013047",
+      "track_id": "ARGO-013047",
+      "motion": null,
       "vectors": {}
     }
   ]
