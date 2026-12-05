@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-05T12:30:00Z",
-  "generated_at": "2026-12-05T12:30:50.117208+00:00",
+  "timestamp": "2026-12-05T13:00:00Z",
+  "generated_at": "2026-12-05T13:00:49.549201+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,57 +11,40 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/781dad4572bd",
+    "path": "/v2/radar/25eeb6ed44cf",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
   },
-  "cell_count": 3,
-  "observed_vectors": 2,
+  "cell_count": 2,
+  "observed_vectors": 1,
   "cells": [
     {
-      "lat": 42.09051,
-      "lon": 7.97895,
-      "area_px": 336,
-      "intensity_index": 0.783,
+      "lat": 41.99528,
+      "lon": 7.98091,
+      "area_px": 427,
+      "intensity_index": 0.798,
       "max_dbz": null,
-      "id": "ARGO-013084",
-      "track_id": "ARGO-013084",
+      "id": "ARGO-013087",
+      "track_id": "ARGO-013087",
       "motion": {
         "type": "observed",
-        "speed_kmh": 53.11,
-        "direction_deg": 343.9,
-        "distance_km": 8.85,
+        "speed_kmh": 6.15,
+        "direction_deg": 232.2,
+        "distance_km": 1.03,
         "interval_min": 10.0
       },
       "vectors": {}
     },
     {
-      "lat": 41.57475,
-      "lon": 8.23216,
-      "area_px": 84,
-      "intensity_index": 0.791,
+      "lat": 41.71135,
+      "lon": 8.47517,
+      "area_px": 35,
+      "intensity_index": 0.723,
       "max_dbz": null,
-      "id": "ARGO-013086",
-      "track_id": "ARGO-013086",
+      "id": "ARGO-013088",
+      "track_id": "ARGO-013088",
       "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 41.78121,
-      "lon": 8.41324,
-      "area_px": 48,
-      "intensity_index": 0.769,
-      "max_dbz": null,
-      "id": "ARGO-013085",
-      "track_id": "ARGO-013085",
-      "motion": {
-        "type": "observed",
-        "speed_kmh": 18.03,
-        "direction_deg": 202.3,
-        "distance_km": 3.0,
-        "interval_min": 10.0
-      },
       "vectors": {}
     }
   ]
