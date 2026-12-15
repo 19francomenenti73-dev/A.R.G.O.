@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-15T13:30:00Z",
-  "generated_at": "2026-12-15T13:30:58.844450+00:00",
+  "timestamp": "2026-12-15T14:00:00Z",
+  "generated_at": "2026-12-15T14:00:52.078537+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,7 +11,7 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/ec91454e77bf",
+    "path": "/v2/radar/9efca8e92792",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
@@ -20,42 +20,42 @@
   "observed_vectors": 1,
   "cells": [
     {
-      "lat": 44.70645,
-      "lon": 18.09644,
-      "area_px": 112,
-      "intensity_index": 0.779,
+      "lat": 45.77173,
+      "lon": 18.25511,
+      "area_px": 153,
+      "intensity_index": 0.805,
       "max_dbz": null,
-      "id": "ARGO-028921",
-      "track_id": "ARGO-028921",
+      "id": "ARGO-028924",
+      "track_id": "ARGO-028924",
       "motion": null,
       "vectors": {}
     },
     {
-      "lat": 45.84203,
-      "lon": 16.77626,
-      "area_px": 81,
-      "intensity_index": 0.807,
-      "max_dbz": null,
-      "id": "ARGO-028922",
-      "track_id": "ARGO-028922",
-      "motion": null,
-      "vectors": {}
-    },
-    {
-      "lat": 46.1753,
-      "lon": 16.68099,
-      "area_px": 47,
+      "lat": 46.41461,
+      "lon": 17.74931,
+      "area_px": 43,
       "intensity_index": 0.741,
       "max_dbz": null,
-      "id": "ARGO-028920",
-      "track_id": "ARGO-028920",
+      "id": "ARGO-028923",
+      "track_id": "ARGO-028923",
       "motion": {
         "type": "observed",
-        "speed_kmh": 48.63,
-        "direction_deg": 166.6,
-        "distance_km": 8.11,
+        "speed_kmh": 37.17,
+        "direction_deg": 150.9,
+        "distance_km": 6.19,
         "interval_min": 10.0
       },
+      "vectors": {}
+    },
+    {
+      "lat": 45.46882,
+      "lon": 16.61584,
+      "area_px": 39,
+      "intensity_index": 0.705,
+      "max_dbz": null,
+      "id": "ARGO-028925",
+      "track_id": "ARGO-028925",
+      "motion": null,
       "vectors": {}
     }
   ]
