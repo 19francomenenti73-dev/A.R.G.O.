@@ -1,8 +1,8 @@
 {
   "schema_version": 5,
   "tracking_revision": 2,
-  "timestamp": "2026-12-16T07:40:00Z",
-  "generated_at": "2026-12-16T07:42:06.706730+00:00",
+  "timestamp": "2026-12-16T08:30:00Z",
+  "generated_at": "2026-12-16T08:31:01.102270+00:00",
   "source": {
     "provider": "RainViewer",
     "attribution": "Weather data by RainViewer",
@@ -11,33 +11,44 @@
   },
   "radar_tiles": {
     "host": "https://tilecache.rainviewer.com",
-    "path": "/v2/radar/f1ade1712bd3",
+    "path": "/v2/radar/14506e1b8f2a",
     "zoom_max": 7,
     "color": 2,
     "options": "0_0"
   },
-  "cell_count": 2,
+  "cell_count": 3,
   "observed_vectors": 0,
   "cells": [
     {
-      "lat": 45.82136,
-      "lon": 12.22935,
-      "area_px": 35,
-      "intensity_index": 0.761,
+      "lat": 44.19008,
+      "lon": 19.7644,
+      "area_px": 30,
+      "intensity_index": 0.871,
       "max_dbz": null,
-      "id": "ARGO-029028",
-      "track_id": "ARGO-029028",
+      "id": "ARGO-029030",
+      "track_id": "ARGO-029030",
       "motion": null,
       "vectors": {}
     },
     {
-      "lat": 44.1822,
-      "lon": 19.77539,
-      "area_px": 25,
-      "intensity_index": 0.869,
+      "lat": 45.20526,
+      "lon": 19.92606,
+      "area_px": 28,
+      "intensity_index": 0.779,
       "max_dbz": null,
-      "id": "ARGO-029029",
-      "track_id": "ARGO-029029",
+      "id": "ARGO-029031",
+      "track_id": "ARGO-029031",
+      "motion": null,
+      "vectors": {}
+    },
+    {
+      "lat": 44.39877,
+      "lon": 6.44559,
+      "area_px": 26,
+      "intensity_index": 0.759,
+      "max_dbz": null,
+      "id": "ARGO-029032",
+      "track_id": "ARGO-029032",
       "motion": null,
       "vectors": {}
     }
